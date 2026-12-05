@@ -4,7 +4,7 @@ MATLAB implementation of the backward/forward sweep (BFS) power flow method for 
 
 ## Scope
 
-This private release candidate contains three radial test systems: 10-, IEEE 33- and IEEE 69-bus. The original backward/forward sweep solver is unchanged. The network-data file is a reduced edition of the March 2019 archive: only the three selected case blocks are retained, byte for byte. No numerical values, DG settings or solver interface have been changed. Other archived cases are outside this edition. The author reports that the code works. Independent MATLAB execution logs and redistribution clearance have not been supplied.
+This software package contains three radial test systems: 10-, IEEE 33- and IEEE 69-bus. The original backward/forward sweep solver is unchanged. The network-data file is a reduced edition of the March 2019 archive: only the three selected case blocks are retained, byte for byte. No numerical values, DG settings or solver interface have been changed. Other archived cases are outside this edition. The author confirms that the code works and that redistribution of the included data is permitted. Independent MATLAB execution logs and third-party permission documents have not been supplied.
 
 ## Key features
 
@@ -151,9 +151,9 @@ See [DATA_SOURCES.md](DATA_SOURCES.md) for the original benchmark references, ro
 
 ## Licensing status
 
-The author has authorized [BSD-3-Clause for the original solver](LICENSE-SOFTWARE.md), limited to the rights held by the author in `FB_load_flow_basecase.m`. It is not a repository-wide license. No redistribution clearance has been established for the archived network-data compilation or associated derived data. The IEEE Access figures retain their CC BY 4.0 attribution, subject to third-party rights. The repository must remain private pending data-rights clearance, a verified independent backup and Git-history cleanup, and explicit publication approval.
+The author has authorized [BSD-3-Clause for the original solver](LICENSE-SOFTWARE.md), limited to the rights held by the author in `FB_load_flow_basecase.m`. It is not a repository-wide license. The author confirms permission to redistribute the included network-data compilation. The dataset sources and applicable third-party rights are documented separately; BSD-3-Clause does not cover these data. The IEEE Access figures retain their CC BY 4.0 attribution, subject to third-party rights.
 
-See the [proposed v1.0.0 release notes](RELEASE_NOTES.md) for verification scope and remaining release gates.
+See the [v1.0.0 release notes](RELEASE_NOTES.md) for package contents and verification scope.
 
 ## Citation
 

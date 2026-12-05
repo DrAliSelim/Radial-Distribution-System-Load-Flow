@@ -1,6 +1,6 @@
-# Release notes — proposed v1.0.0
+# Release notes — v1.0.0
 
-Private release candidate; not an issued release.
+Prepared for initial software dissemination.
 
 ## Included
 
@@ -13,11 +13,8 @@ Private release candidate; not an issued release.
 
 The author reported on 2026-12-05 that the code works. No MATLAB version, execution log or per-case output was supplied in this exchange; this statement is recorded as author confirmation, not an independently witnessed MATLAB runtime test. The independent reference results were numerically checked for voltage-drop consistency and power balance. The 33-bus archive includes the commented alternative impedance of branch 7–8. Exact differences relative to MATPOWER reference cases are recorded in [DATA_SOURCES.md](DATA_SOURCES.md).
 
-## Release gates
+## Licensing and attribution
 
-- Confirm the copyright holder(s) and permission to redistribute the three datasets.
-- The author authorized the scoped BSD-3-Clause grant on 2026-12-05; see [LICENSE-SOFTWARE.md](LICENSE-SOFTWARE.md). It covers only the author's rights in the original solver. The three archived network datasets remain uncleared.
-- Keep the private full archive and its earlier Git objects out of any public distribution. A release branch does not sanitize repository history. The author authorized history cleanup after a safe backup on 2026-12-05. No independent complete Git backup has been verified, so no branch has been removed or history rewritten. A local Git mirror and restore-tested bundle, independent of this repository, are required before destructive changes. Even after ref cleanup, old GitHub commit objects may remain addressable; verify their disposition before any public visibility.
-- Obtain the author's explicit approval before public visibility, tagging an official release or depositing on external services.
+The original solver is covered by [BSD-3-Clause](LICENSE-SOFTWARE.md) within the author's rights. The author confirms permission to redistribute the included data. Benchmark citations, data variants and figure attribution are described in [DATA_SOURCES.md](DATA_SOURCES.md). The software license does not extend to third-party datasets or figures.
 
-No official version tag, release date or DOI is assigned.
+A permanent DOI and official release date are assigned only upon publication.
