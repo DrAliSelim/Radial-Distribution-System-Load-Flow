@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the related publication where applicable."
+title: "Radial Distribution System Load Flow"
+type: software
+authors:
+  - family-names: Selim
+    given-names: Ali
+    orcid: "https://orcid.org/0000-0002-3034-2592"
+    affiliation: "Aswan University, Egypt; University of Jaén, Spain"
+repository-code: "https://github.com/DrAliSelim/Radial-Distribution-System-Load-Flow"
+keywords:
+  - radial distribution systems
+  - backward-forward sweep
+  - power flow
+  - MATLAB
+references:
+  - type: article
+    title: "Optimal Placement of DGs in Distribution System Using an Improved Harris Hawks Optimizer Based on Single- and Multi-Objective Approaches"
+    authors:
+      - family-names: Selim
+        given-names: Ali
+      - family-names: Kamel
+        given-names: Salah
+      - family-names: Alghamdi
+        given-names: Ali S.
+      - family-names: Jurado
+        given-names: Francisco
+    journal: IEEE Access
+    year: 2020
+    doi: "10.1109/ACCESS.2020.2980245"

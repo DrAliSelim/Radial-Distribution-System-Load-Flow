@@ -1,0 +1,4 @@
+system_id,active_loss_kw,reactive_loss_kvar,vmin_pu,critical_bus,published_active_loss_kw,absolute_active_loss_difference_kw,iterations,max_complex_voltage_change_pu,max_kvl_residual_pu,max_power_balance_residual_kw_or_kvar
+10,783.77845166,1036.47441141,0.8375035553,10,783.7784,0.00005166,15,9.897722e-13,3.580006e-14,8.774350e-10
+33,210.98755448,143.12838195,0.9037778999,18,210.9862,0.00135448,12,9.865084e-14,1.483853e-15,1.449507e-11
+69,224.95197410,102.14660462,0.9091911223,65,224.95,0.00197410,12,2.721379e-13,6.704056e-15,5.596235e-11

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="539" height="112" viewBox="0 0 539 112" role="img" aria-labelledby="title desc">
+<title id="title">10-bus radial distribution system</title>
+<desc id="desc">Reconstructed from the 9 energized branches in FB_system_Data.m, System_ID 10; no geographic coordinates assumed. Base voltage 23 kV, base power 100 MVA.</desc>
+<rect width="539" height="112" fill="white"/>
+<g fill="none" stroke="black" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter">
+<polyline id="branch-1-2" data-from="1" data-to="2" points="40,72 91,72"/>
+<polyline id="branch-2-3" data-from="2" data-to="3" points="91,72 142,72"/>
+<polyline id="branch-3-4" data-from="3" data-to="4" points="142,72 193,72"/>
+<polyline id="branch-4-5" data-from="4" data-to="5" points="193,72 244,72"/>
+<polyline id="branch-5-6" data-from="5" data-to="6" points="244,72 295,72"/>
+<polyline id="branch-6-7" data-from="6" data-to="7" points="295,72 346,72"/>
+<polyline id="branch-7-8" data-from="7" data-to="8" points="346,72 397,72"/>
+<polyline id="branch-8-9" data-from="8" data-to="9" points="397,72 448,72"/>
+<polyline id="branch-9-10" data-from="9" data-to="10" points="448,72 499,72"/>
+</g><g stroke="black" stroke-width="2.2" stroke-linecap="square">
+<line id="bus-1" x1="40" y1="57" x2="40" y2="87"/>
+<line id="bus-2" x1="91" y1="57" x2="91" y2="87"/>
+<line id="bus-3" x1="142" y1="57" x2="142" y2="87"/>
+<line id="bus-4" x1="193" y1="57" x2="193" y2="87"/>
+<line id="bus-5" x1="244" y1="57" x2="244" y2="87"/>
+<line id="bus-6" x1="295" y1="57" x2="295" y2="87"/>
+<line id="bus-7" x1="346" y1="57" x2="346" y2="87"/>
+<line id="bus-8" x1="397" y1="57" x2="397" y2="87"/>
+<line id="bus-9" x1="448" y1="57" x2="448" y2="87"/>
+<line id="bus-10" x1="499" y1="57" x2="499" y2="87"/>
+</g><g fill="black" font-family="Liberation Serif, Times New Roman, serif" font-size="16" font-weight="bold" text-anchor="middle">
+<text id="label-1" x="40" y="51">1</text>
+<text id="label-2" x="91" y="51">2</text>
+<text id="label-3" x="142" y="51">3</text>
+<text id="label-4" x="193" y="51">4</text>
+<text id="label-5" x="244" y="51">5</text>
+<text id="label-6" x="295" y="51">6</text>
+<text id="label-7" x="346" y="51">7</text>
+<text id="label-8" x="397" y="51">8</text>
+<text id="label-9" x="448" y="51">9</text>
+<text id="label-10" x="499" y="51">10</text>
+</g></svg>
